@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Opportunities | ROKO DYNAMICS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="explore-page">
+
+    <header class="dashboard-header">
+        <a href="index.html" class="logo">
+            ROKO <span>DYNAMICS</span>
+        </a>
+
+        <nav class="explore-nav">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="explore.html">Explore Talent</a>
+            <a href="profile.html">My Profile</a>
+        </nav>
+
+        <button onclick="logoutUser()" class="logout-btn">
+            Logout ↗
+        </button>
+    </header>
+
+    <main class="opportunity-main">
+
+        <section class="explore-heading">
+            <p class="hero-tag">TURN SKILLS INTO EXPERIENCE</p>
+
+            <h1>
+                Discover New<br>
+                <span>Opportunities.</span>
+            </h1>
+
+            <p>
+                Find exciting projects, collaborate with creators
+                and gain real-world experience through meaningful work.
+            </p>
+        </section>
+
+        <!-- Opportunity Tabs -->
+        <section class="opportunity-section">
+
+            <div class="op-tabs">
+                <button
+                    class="op-tab active"
+                    id="browseTab"
+                    onclick="showOpportunityTab('browse')">
+                    Browse Opportunities
+                </button>
+
+                <button
+                    class="op-tab"
+                    id="postTab"
+                    onclick="showOpportunityTab('post')">
+                    Post a Requirement +
+                </button>
+            </div>
+
+            <!-- Browse Opportunities -->
+            <div id="browseSection">
+
+                <div class="op-search">
+
+                    <input
+                        type="text"
+                        id="opSearch"
+                        placeholder="Search opportunities..."
+                    >
+
+                    <select id="opCategory">
+                        <option value="all">All Categories</option>
+                        <option value="Photography">Photography</option>
+                        <option value="Design">Design</option>
+                        <option value="Video Editing">Video Editing</option>
+                        <option value="Event Management">Event Management</option>
+                        <option value="Content Creation">Content Creation</option>
+                        <option value="Music">Music</option>
+                        <option value="Dance">Dance</option>
+                        <option value="Stand-up Comedy">Stand-up Comedy</option>
+                    </select>
+
+                    <button
+                        onclick="filterOpportunities()"
+                        class="primary-btn">
+                        Search →
+                    </button>
+
+                </div>
+
+                <div class="talent-section-heading">
+                    <div>
+                        <p class="hero-tag">FIND YOUR NEXT PROJECT</p>
+                        <h2>Available Opportunities</h2>
+                    </div>
+                </div>
+
+                <div id="opportunityGrid" class="opportunity-grid">
+
+                    <div class="opportunity-card">
+                        <p class="talent-role">PHOTOGRAPHY</p>
+                        <h3>College Photography Event</h3>
+                        <p>Looking for a beginner photographer to assist with event coverage.</p>
+                        <p><strong>Skills:</strong> Photography</p>
+                        <p><strong>Helpers:</strong> 2</p>
+                        <p><strong>Location:</strong> Vijayawada</p>
+                        <button
+                            class="connect-btn"
+                            onclick="applyOpportunity('College Photography Event')">
+                            Apply Now →
+                        </button>
+                    </div>
+
+                    <div class="opportunity-card">
+                        <p class="talent-role">DESIGN</p>
+                        <h3>Creative Poster Design</h3>
+                        <p>Need a creative beginner to design posters for an upcoming event.</p>
+                        <p><strong>Skills:</strong> Graphic Design</p>
+                        <p><strong>Helpers:</strong> 1</p>
+                        <p><strong>Location:</strong> Online</p>
+                        <button
+                            class="connect-btn"
+                            onclick="applyOpportunity('Creative Poster Design')">
+                            Apply Now →
+                        </button>
+                    </div>
+
+                    <div class="opportunity-card">
+                        <p class="talent-role">VIDEO EDITING</p>
+                        <h3>Short Video Production</h3>
+                        <p>Join a creative team to edit short promotional videos.</p>
+                        <p><strong>Skills:</strong> Video Editing</p>
+                        <p><strong>Helpers:</strong> 2</p>
+                        <p><strong>Location:</strong> Hybrid</p>
+                        <button
+                            class="connect-btn"
+                            onclick="applyOpportunity('Short Video Production')">
+                            Apply Now →
+                        </button>
+                    </div>
+
+                </div>
+
+                <p id="opMessage" class="form-message"></p>
+
+            </div>
+
+            <!-- Post Requirement -->
+            <div id="postSection" style="display: none;">
+
+                <div class="post-form-card">
+
+                    <p class="hero-tag">CREATE AN OPPORTUNITY</p>
+                    <h2>Post Your Requirement</h2>
+
+                    <p class="op-subtitle">
+                        Tell the community what kind of talent
+                        you need for your project.
+                    </p>
+
+                    <form id="helperForm">
+
+                        <label for="projectName">Project / Event Name</label>
+                        <input
+                            type="text"
+                            id="projectName"
+                            placeholder="Enter project name"
+                            required
+                        >
+
+                        <label for="requiredSkill">Required Skill</label>
+                        <select id="requiredSkill" required>
+                            <option value="">Select a skill</option>
+                            <option value="Photography">Photography</option>
+                            <option value="Design">Graphic Design</option>
+                            <option value="Video Editing">Video Editing</option>
+                            <option value="Event Management">Event Management</option>
+                            <option value="Content Creation">Content Creation</option>
+                            <option value="Music">Music</option>
+                            <option value="Dance">Dance</option>
+                            <option value="Stand-up Comedy">Stand-up Comedy</option>
+                        </select>
+
+                        <label for="helperCount">Number of Helpers</label>
+                        <input
+                            type="number"
+                            id="helperCount"
+                            min="1"
+                            placeholder="Example: 2"
+                            required
+                        >
+
+                        <label for="projectDate">Project Date</label>
+                        <input
+                            type="date"
+                            id="projectDate"
+                            required
+                        >
+
+                        <label for="projectLocation">Location</label>
+                        <input
+                            type="text"
+                            id="projectLocation"
+                            placeholder="Enter location or Online"
+                            required
+                        >
+
+                        <label for="workType">Work Type</label>
+                        <select id="workType" required>
+                            <option value="">Select work type</option>
+                            <option value="Free">Free / Experience Based</option>
+                            <option value="Paid">Paid</option>
+                        </select>
+
+                        <label for="projectDescription">Project Description</label>
+                        <textarea
+                            id="projectDescription"
+                            rows="4"
+                            placeholder="Explain your project and requirements..."
+                            required>
+                        </textarea>
+
+                        <button type="submit" class="primary-btn post-submit">
+                            Publish Opportunity →
+                        </button>
+
+                    </form>
+
+                    <p id="postMessage" class="form-message"></p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        © 2026 ROKO DYNAMICS. All Rights Reserved.
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

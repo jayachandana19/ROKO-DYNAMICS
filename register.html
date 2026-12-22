@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | ROKO DYNAMICS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="auth-page">
+
+    <header class="main-header">
+        <a href="index.html" class="logo">
+            ROKO <span>DYNAMICS</span>
+        </a>
+        <a href="index.html" class="header-login">Home ↗</a>
+    </header>
+
+    <main class="auth-container">
+
+        <section class="auth-info">
+            <p class="hero-tag">START YOUR JOURNEY</p>
+
+            <h1>
+                Create.<br>
+                Connect.<br>
+                <span>Achieve.</span>
+            </h1>
+
+            <p>
+                Join a growing community of creators and aspiring
+                talent. Showcase your skills, discover opportunities
+                and build something meaningful.
+            </p>
+
+            <div class="auth-highlight">
+                YOUR NEXT OPPORTUNITY STARTS HERE.
+            </div>
+        </section>
+
+        <section class="auth-card">
+
+            <h2>Create Account</h2>
+            <p class="auth-subtitle">
+                Join the ROKO DYNAMICS community
+            </p>
+
+            <form id="registerForm">
+
+                <label for="registerName">Full Name</label>
+                <input
+                    type="text"
+                    id="registerName"
+                    placeholder="Enter your full name"
+                    required
+                >
+
+                <label for="registerEmail">Email Address</label>
+                <input
+                    type="email"
+                    id="registerEmail"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="registerRole">Choose Your Role</label>
+                <select id="registerRole" required>
+                    <option value="">Select your role</option>
+                    <option value="Creator">Creator</option>
+                    <option value="Beginner">Beginner / Helper</option>
+                    <option value="Event Organizer">Event Organizer</option>
+                </select>
+
+                <label for="registerPassword">Password</label>
+                <input
+                    type="password"
+                    id="registerPassword"
+                    placeholder="Create a password"
+                    minlength="6"
+                    required
+                >
+
+                <label for="confirmPassword">Confirm Password</label>
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    placeholder="Re-enter your password"
+                    minlength="6"
+                    required
+                >
+
+                <button type="submit" class="primary-btn auth-submit">
+                    Create My Account →
+                </button>
+
+                <p id="registerMessage" class="form-message"></p>
+
+            </form>
+
+            <p class="auth-switch">
+                Already have an account?
+                <a href="login.html">Login</a>
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

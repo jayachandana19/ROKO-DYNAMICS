@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | ROKO DYNAMICS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+
+    <header class="main-header">
+        <a href="index.html" class="logo">
+            ROKO <span>DYNAMICS</span>
+        </a>
+        <a href="index.html" class="header-login">Home ↗</a>
+    </header>
+
+    <main class="auth-container">
+
+        <section class="auth-info">
+            <p class="hero-tag">WELCOME BACK</p>
+            <h1>Good to see<br>you <span>again.</span></h1>
+            <p>
+                Continue your journey. Discover opportunities,
+                connect with creative people and grow together.
+            </p>
+            <div class="auth-highlight">
+                DISCOVER. CONNECT. GROW.
+            </div>
+        </section>
+
+        <section class="auth-card">
+            <h2>Welcome Back!</h2>
+            <p class="auth-subtitle">Login to your ROKO account</p>
+
+            <form id="loginForm">
+
+                <label for="loginEmail">Email Address</label>
+                <input
+                    type="email"
+                    id="loginEmail"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="loginPassword">Password</label>
+                <input
+                    type="password"
+                    id="loginPassword"
+                    placeholder="Enter your password"
+                    required
+                >
+
+                <button type="submit" class="primary-btn auth-submit">
+                    Login to Account →
+                </button>
+
+                <p id="loginMessage" class="form-message"></p>
+
+            </form>
+
+            <p class="auth-switch">
+                Don't have an account?
+                <a href="register.html">Create Account</a>
+            </p>
+        </section>
+
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

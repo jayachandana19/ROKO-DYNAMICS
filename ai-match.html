@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Talent Match | ROKO DYNAMICS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="explore-page">
+
+    <header class="dashboard-header">
+        <a href="index.html" class="logo">
+            ROKO <span>DYNAMICS</span>
+        </a>
+
+        <nav class="explore-nav">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="explore.html">Explore Talent</a>
+            <a href="opportunities.html">Opportunities</a>
+            <a href="profile.html">My Profile</a>
+        </nav>
+
+        <button onclick="logoutUser()" class="logout-btn">
+            Logout ↗
+        </button>
+    </header>
+
+    <main class="explore-main">
+
+        <section class="explore-heading">
+            <p class="hero-tag">SMART TALENT DISCOVERY</p>
+
+            <h1>
+                Find Your Perfect<br>
+                <span>Match.</span>
+            </h1>
+
+            <p>
+                Discover opportunities and creative people based
+                on your skills, interests and goals.
+            </p>
+        </section>
+
+        <!-- AI Match Search -->
+        <section class="match-container">
+
+            <div class="match-card">
+
+                <div class="match-icon">✧</div>
+
+                <p class="hero-tag">AI-POWERED DISCOVERY</p>
+
+                <h2>Let's Find Your Match</h2>
+
+                <p class="op-subtitle">
+                    Select your skill and interests to discover
+                    suitable opportunities.
+                </p>
+
+                <form id="matchForm">
+
+                    <label for="matchSkill">Your Primary Skill</label>
+
+                    <select id="matchSkill" required>
+                        <option value="">Select your skill</option>
+                        <option value="Photography">Photography</option>
+                        <option value="Design">Graphic Design</option>
+                        <option value="Video Editing">Video Editing</option>
+                        <option value="Event Management">Event Management</option>
+                        <option value="Content Creation">Content Creation</option>
+                        <option value="Music">Music</option>
+                        <option value="Dance">Dance</option>
+                        <option value="Stand-up Comedy">Stand-up Comedy</option>
+                    </select>
+
+                    <label for="matchInterest">Your Interest</label>
+
+                    <select id="matchInterest" required>
+                        <option value="">Select your interest</option>
+                        <option value="Learning">Learning New Skills</option>
+                        <option value="Experience">Gaining Experience</option>
+                        <option value="Collaboration">Creative Collaboration</option>
+                        <option value="Paid Work">Paid Opportunities</option>
+                        <option value="Networking">Building Connections</option>
+                    </select>
+
+                    <label for="matchLocation">Preferred Location</label>
+
+                    <input
+                        type="text"
+                        id="matchLocation"
+                        placeholder="Example: Vijayawada or Online"
+                    >
+
+                    <button type="submit" class="primary-btn match-submit">
+                        Find My Match ✧
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <!-- Match Results -->
+        <section id="matchResults" class="match-results" style="display: none;">
+
+            <p class="hero-tag">YOUR DISCOVERY RESULTS</p>
+
+            <h2>Recommended Opportunities</h2>
+
+            <div id="matchGrid" class="opportunity-grid"></div>
+
+            <p id="matchMessage" class="form-message"></p>
+
+        </section>
+
+        <section class="explore-banner">
+            <p class="hero-tag">YOUR POTENTIAL HAS NO LIMITS</p>
+            <h2>The right connection can change everything.</h2>
+            <p>Discover. Connect. Grow.</p>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        © 2026 ROKO DYNAMICS. All Rights Reserved.
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

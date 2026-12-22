@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Talent | ROKO DYNAMICS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="explore-page">
+
+    <header class="dashboard-header">
+        <a href="index.html" class="logo">
+            ROKO <span>DYNAMICS</span>
+        </a>
+
+        <nav class="explore-nav">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="opportunities.html">Opportunities</a>
+            <a href="profile.html">My Profile</a>
+        </nav>
+
+        <button onclick="logoutUser()" class="logout-btn">
+            Logout ↗
+        </button>
+    </header>
+
+    <main class="explore-main">
+
+        <section class="explore-heading">
+            <p class="hero-tag">DISCOVER CREATIVE PEOPLE</p>
+
+            <h1>
+                Find Your Next<br>
+                <span>Connection.</span>
+            </h1>
+
+            <p>
+                Explore talented creators and aspiring individuals.
+                Connect with people, share ideas and build together.
+            </p>
+        </section>
+
+        <section class="talent-search">
+
+            <input
+                type="text"
+                id="talentSearch"
+                placeholder="Search by name or skill..."
+            >
+
+            <select id="talentCategory">
+                <option value="all">All Categories</option>
+                <option value="Photography">Photography</option>
+                <option value="Graphic Design">Graphic Design</option>
+                <option value="Video Editing">Video Editing</option>
+                <option value="Content Creation">Content Creation</option>
+                <option value="Event Management">Event Management</option>
+                <option value="Music">Music</option>
+                <option value="Dance">Dance</option>
+                <option value="Stand-up Comedy">Stand-up Comedy</option>
+            </select>
+
+            <button onclick="filterTalent()" class="primary-btn">
+                Search →
+            </button>
+
+        </section>
+
+        <section class="talent-section">
+
+            <div class="talent-section-heading">
+                <div>
+                    <p class="hero-tag">OUR COMMUNITY</p>
+                    <h2>Explore Talent</h2>
+                </div>
+
+                <span id="talentCount">Discover people</span>
+            </div>
+
+            <div id="talentGrid" class="talent-grid">
+
+                <div class="talent-card">
+                    <div class="talent-avatar">A</div>
+                    <p class="talent-role">CREATOR</p>
+                    <h3>Ananya</h3>
+                    <p>Photography • Content Creation</p>
+                    <button onclick="connectTalent('Ananya')" class="connect-btn">
+                        Connect →
+                    </button>
+                </div>
+
+                <div class="talent-card">
+                    <div class="talent-avatar">R</div>
+                    <p class="talent-role">CREATOR</p>
+                    <h3>Rahul</h3>
+                    <p>Graphic Design • Video Editing</p>
+                    <button onclick="connectTalent('Rahul')" class="connect-btn">
+                        Connect →
+                    </button>
+                </div>
+
+                <div class="talent-card">
+                    <div class="talent-avatar">P</div>
+                    <p class="talent-role">BEGINNER</p>
+                    <h3>Priya</h3>
+                    <p>Dance • Event Management</p>
+                    <button onclick="connectTalent('Priya')" class="connect-btn">
+                        Connect →
+                    </button>
+                </div>
+
+                <div class="talent-card">
+                    <div class="talent-avatar">K</div>
+                    <p class="talent-role">BEGINNER</p>
+                    <h3>Kiran</h3>
+                    <p>Photography • Music</p>
+                    <button onclick="connectTalent('Kiran')" class="connect-btn">
+                        Connect →
+                    </button>
+                </div>
+
+            </div>
+
+            <p id="talentMessage" class="form-message"></p>
+
+        </section>
+
+        <section class="explore-banner">
+            <p class="hero-tag">YOUR NEXT STEP STARTS HERE</p>
+            <h2>Have a skill to showcase?</h2>
+            <p>Create your profile and let opportunities find you.</p>
+            <a href="profile.html" class="primary-btn">
+                Build Your Profile →
+            </a>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        © 2026 ROKO DYNAMICS. All Rights Reserved.
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
